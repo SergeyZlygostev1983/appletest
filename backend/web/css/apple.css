@@ -1,0 +1,18 @@
+.apple-green { background-color: #4CAF50; }
+.apple-red { background-color: #F44336; }
+.apple-yellow { background-color: #FFEB3B; }
+.apple-pink { background-color: #E91E63; }
+.apple-orange { background-color: #FF9800; }
+
+.apple-status {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-on_tree { background-color: #4CAF50; color: white; }
+.status-on_ground { background-color: #FF9800; color: white; }
+.status-spoiled { background-color: #795548; color: white; }
+.status-eaten { background-color: #9E9E9E; color: white; }
